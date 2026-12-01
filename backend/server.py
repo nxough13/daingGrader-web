@@ -72,13 +72,10 @@ app.add_middleware(
 from auth_web import router as auth_router, _get_current_user, JWT_SECRET, JWT_ALGORITHM, _init_firebase_admin, _verify_firebase_token
 app.include_router(auth_router, prefix="/auth", tags=["auth"])
 
-# --- 🧠 LOAD YOUR AI MODEL HERE ---
-# Uses ai/model.py module — loads once, stays in memory
-try:
-    model = ai_load_model("best.pt")
-except Exception as e:
-    print(f"❌ Error loading model: {e}")
-    model = None
+# --- 🧠 AI MODEL: lazy-loaded on first /grade request ---
+# Model is NOT loaded at startup to avoid OOM on free-tier hosting (e.g. Render 512MB).
+# ai_get_model() in ai/model.py handles loading on first call.
+model = None
 # ----------------------------------
 
 # Dataset & History Setup
