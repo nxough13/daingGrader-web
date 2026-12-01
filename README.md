@@ -1,6 +1,6 @@
 <div align="center">
 
-```
+<pre>
 ╔══════════════════════════════════════════════════════╗
 ║                                                      ║
 ║        🐟  D A I N G  G R A D E R  W E B  🐟        ║
@@ -8,7 +8,7 @@
 ║           Dried Fish Quality Grading System          ║
 ║                                                      ║
 ╚══════════════════════════════════════════════════════╝
-```
+</pre>
 
 ![Made with React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white&labelColor=1e3a5f)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=1e3a5f)
@@ -204,12 +204,10 @@ The project focuses on helping fish vendors and buyers assess the quality of *da
 
 <div align="center">
 
-```
-  🐟 ～～～～～～～～～～～～～～～～～～～～～～～ 🐟
-       DaingGrader — Dried Fish Quality Grading
-  🐟 ～～～～～～～～～～～～～～～～～～～～～～～ 🐟
-```
-
-*Built with 🤍 as a school capstone project*
+<pre>
+🐟 ～～～～～～～～～～～～～～～～～～～～～～～ 🐟
+      DaingGrader — Dried Fish Quality Grading
+🐟 ～～～～～～～～～～～～～～～～～～～～～～～ 🐟
+</pre>
 
 </div>
