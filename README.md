@@ -14,7 +14,9 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=1e3a5f)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Python-009688?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=1e3a5f)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=1e3a5f)
-![Deployed on Vercel](https://img.shields.io/badge/Deployed-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1e3a5f)
+[![Deployed on Vercel](https://img.shields.io/badge/Deployed-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1e3a5f)](https://daing-grader-web.vercel.app)
+
+**🌐 Deployed on Vercel → [daing-grader-web.vercel.app](https://daing-grader-web.vercel.app)**
 
 </div>
 
@@ -209,5 +211,7 @@ The project focuses on helping fish vendors and buyers assess the quality of *da
       DaingGrader — Dried Fish Quality Grading
 🐟 ～～～～～～～～～～～～～～～～～～～～～～～ 🐟
 </pre>
+
+**🌐 Deployed on Vercel → [daing-grader-web.vercel.app](https://daing-grader-web.vercel.app)**
 
 </div>
